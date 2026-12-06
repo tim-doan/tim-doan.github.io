@@ -31,9 +31,9 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: clamp(17px, 0.3vw + 16px, 19px);
-  line-height: 1.6;
+  font-family: var(--sans);
+  font-size: clamp(15.5px, 0.25vw + 15px, 17px);
+  line-height: 1.65;
 }
 
 /* ---------- Layout ---------- */
@@ -79,7 +79,7 @@ body {
 
 .name {
   margin: 1.5rem 0 0;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: clamp(2rem, 5vw, 3.25rem);
   line-height: 1.05;
   font-weight: 700;
@@ -128,10 +128,6 @@ body {
 
 /* ---------- Sections ---------- */
 
-.content {
-  counter-reset: section;
-}
-
 section + section {
   margin-top: clamp(2.5rem, 5vw, 4rem);
 }
@@ -140,16 +136,11 @@ h2 {
   margin: 0 0 1.5rem;
   padding-top: 1rem;
   border-top: 2px solid var(--rule);
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  font-weight: 600;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 1.6vw + 0.8rem, 1.55rem);
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
-}
-
-h2::before {
-  counter-increment: section;
-  content: counter(section, decimal-leading-zero) " / ";
+  letter-spacing: 0.1em;
 }
 
 p {
@@ -184,10 +175,10 @@ p:last-child {
 
 .list--projects h3 {
   margin: 0 0 0.4rem;
-  font-family: var(--sans);
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 /* ---------- Links ---------- */
